@@ -1,0 +1,23 @@
+public class Employee {
+    private int id;
+    private String name;
+    private double hoursWorked;
+    private double payRate;
+
+    // The Constructor: This "builds" the employee object
+    public Employee(int id, String name, double hoursWorked, double payRate) {
+        this.id = id;
+        this.name = name;
+        this.hoursWorked = hoursWorked;
+        this.payRate = payRate;
+    }
+
+    // A method to calculate the pay
+    public double getGrossPay() {
+        return hoursWorked * payRate;
+    }
+
+    // Getters so your PayrollCalculator can "see" the data
+    public int getId() { return id; }
+    public String getName() { return name; }
+}
